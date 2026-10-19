@@ -50,6 +50,18 @@
         height: 200px; /* Adjust the height as needed */
         object-fit: cover;
     }
+    .btn-dice {
+        background-color: #005a55;
+        border-color: #005a55;
+        color: #fff;
+        text-transform: none;
+    }
+    .btn-dice:hover,
+    .btn-dice:focus {
+        background-color: #004541;
+        border-color: #004541;
+        color: #fff;
+    }
 </style>
 <script>
     // Initialize tooltips
@@ -107,9 +119,9 @@
 <div class="container">
     <h2 class="mb-4 mt-3">Online Tools</h2>
         <div class="row">
-            <div class="col-md-4">
+            <div class="col-md-4 mb-4">
                 <div class="card h-100">
-                    <img class="card-img-top img-fluid" src="images/gess.png" alt="Card image cap">
+                    <img class="card-img-top img-fluid" src="images/gess.png" alt="GESS v2 interface">
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title">
                             GESS v2
@@ -122,6 +134,19 @@
                     </div>
                 </div>
             </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img class="card-img-top img-fluid" src="images/dice-ex.png" alt="DiCE-Ex interface">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">DiCE-Ex v2.0.0</h5>
+                        <p class="card-text hover-expand">
+                            DiCE-Ex is a web server for network-based differential-centrality gene exploration. It combines expression-based gene selection with network-topology analysis to identify disease-associated critical genes.
+                        </p>
+                        <a href="https://connect.posit.iu.edu/DiCE-Ex/" class="btn btn-dice mt-auto">CHECKOUT DiCE-Ex</a>
+                    </div>
+                </div>
+            </div>
+        </div>
 </div>
 
 
